@@ -1,3 +1,5 @@
+[![License](https://img.shields.io/badge/License-All%20rights%20reserved-64748b)](LICENSE)
+
 # RetroNet 1999
 
 An interactive simulation of late-1990s desktop computing and internet culture.
@@ -90,3 +92,7 @@ npm run dev
 <p align="center">
   <b>© 1999 RetroNet Corp. Simulation authorized for research purposes only.</b>
 </p>
+
+## Licensing
+
+Original project materials are [all rights reserved](LICENSE). Third-party components retain their own licenses.
