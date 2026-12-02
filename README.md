@@ -2,6 +2,15 @@
 
 # RetroNet 1999
 
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Purpose** | Interactive late-1990s desktop simulation with window management, persistent state and retro applications. |
+| **Stack** | React, TypeScript, Tailwind CSS, Framer Motion |
+| **Quick note** | Run the desktop simulator and landing page using their respective npm scripts. |
+
+
 An interactive simulation of late-1990s desktop computing and internet culture.
 
 [Source repository](https://github.com/vitesh9876/RetroNet-1999) · [Developer profile](https://github.com/vitesh9876)
