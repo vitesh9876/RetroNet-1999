@@ -1,4 +1,10 @@
-# 📟 RetroNet 1999: The Digital Time Machine
+# RetroNet 1999
+
+An interactive simulation of late-1990s desktop computing and internet culture.
+
+[Source repository](https://github.com/vitesh9876/RetroNet-1999) · [Developer profile](https://github.com/vitesh9876)
+
+---
 
 <p align="center">
   <img src="landing-page/public/favicon.png" width="128" />
@@ -10,7 +16,7 @@
 
 ---
 
-## 🖥️ System Overview
+## System Overview
 
 <p align="center">
   <img src="landing-page/public/assets/desktop.png" width="1000" alt="RetroNet 1999 Desktop" />
@@ -20,7 +26,7 @@
 
 ---
 
-## 🕹️ Interactive Features
+## Interactive Features
 
 ### **1. The Core OS Simulation**
 *   **Active Window Manager**: Drag, resize, and minimize windows with native z-index handling.
@@ -42,7 +48,7 @@ RetroNet 1999 is more than a simulator—it's a game. Complete secret objectives
 
 ---
 
-## 🛠️ System Architecture
+## System Architecture
 
 | Component | Technology | Role |
 | :--- | :--- | :--- |
@@ -54,7 +60,7 @@ RetroNet 1999 is more than a simulator—it's a game. Complete secret objectives
 
 ---
 
-## 👨‍💻 Developer Credits
+## Developer Credits
 
 **Created & Designed by [Vitesh Pallapothu](https://github.com/vitesh9876)**
 
@@ -62,7 +68,7 @@ This project was built from the ground up to provide the most authentic 90s web 
 
 ---
 
-## 📦 Getting Started
+## Getting Started
 
 ```bash
 # 1. Clone the repository
